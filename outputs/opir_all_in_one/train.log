@@ -1,0 +1,149 @@
+2026-01-31 13:45:14,851 | INFO | All training pairs saved to: /determined/alluxio/qinbeijia/image_restoration2/outputs/opir_all_in_one/train_pairs.txt
+2026-01-31 13:45:14,902 | INFO | Train pairs: 88347
+2026-01-31 13:45:14,902 | INFO | Val pairs: 500
+2026-01-31 13:59:29,196 | INFO | All training pairs saved to: /determined/alluxio/qinbeijia/image_restoration2/outputs/opir_all_in_one/train_pairs.txt
+2026-01-31 13:59:29,238 | INFO | Train pairs: 88347
+2026-01-31 13:59:29,238 | INFO | Val pairs: 500
+2026-01-31 14:03:46,641 | INFO | All training pairs saved to: /determined/alluxio/qinbeijia/image_restoration2/outputs/opir_all_in_one/train_pairs.txt
+2026-01-31 14:03:46,681 | INFO | Train pairs: 88347
+2026-01-31 14:03:46,681 | INFO | Val pairs: 500
+2026-01-31 14:11:44,170 | INFO | All training pairs saved to: /determined/alluxio/qinbeijia/image_restoration2/outputs/opir_all_in_one/train_pairs.txt
+2026-01-31 14:11:44,212 | INFO | Train pairs: 88347
+2026-01-31 14:11:44,212 | INFO | Val pairs: 500
+2026-01-31 14:51:06,741 | INFO | All training pairs saved to: /determined/alluxio/qinbeijia/image_restoration2/outputs/opir_all_in_one/train_pairs.txt
+2026-01-31 14:51:06,792 | INFO | Train pairs: 88347
+2026-01-31 14:51:06,792 | INFO | Val pairs: 500
+2026-01-31 14:52:03,582 | INFO | iter 100 | loss 0.1829 | lr 2.00e-04 | time 51.93s/100 (0.519s/step) | data 2.55s | compute 49.34s
+2026-01-31 14:52:53,664 | INFO | iter 200 | loss 0.1826 | lr 2.00e-04 | time 50.08s/100 (0.501s/step) | data 0.06s | compute 49.66s
+2026-01-31 14:53:43,807 | INFO | iter 300 | loss 0.1888 | lr 2.00e-04 | time 50.14s/100 (0.501s/step) | data 0.05s | compute 49.72s
+2026-01-31 14:54:33,932 | INFO | iter 400 | loss 0.1655 | lr 2.00e-04 | time 50.12s/100 (0.501s/step) | data 0.06s | compute 49.69s
+2026-01-31 14:55:24,154 | INFO | iter 500 | loss 0.1545 | lr 2.00e-04 | time 50.23s/100 (0.502s/step) | data 0.05s | compute 49.81s
+2026-01-31 14:56:14,383 | INFO | iter 600 | loss 0.1355 | lr 2.00e-04 | time 50.23s/100 (0.502s/step) | data 0.05s | compute 49.81s
+2026-01-31 14:57:04,648 | INFO | iter 700 | loss 0.1295 | lr 2.00e-04 | time 50.28s/100 (0.503s/step) | data 0.06s | compute 49.86s
+2026-01-31 14:57:54,938 | INFO | iter 800 | loss 0.1316 | lr 2.00e-04 | time 50.28s/100 (0.503s/step) | data 0.05s | compute 49.87s
+2026-01-31 14:58:45,178 | INFO | iter 900 | loss 0.1227 | lr 2.00e-04 | time 50.23s/100 (0.502s/step) | data 0.06s | compute 49.81s
+2026-01-31 14:59:35,410 | INFO | iter 1000 | loss 0.1473 | lr 2.00e-04 | time 50.24s/100 (0.502s/step) | data 0.06s | compute 49.80s
+2026-01-31 15:00:25,686 | INFO | iter 1100 | loss 0.1300 | lr 2.00e-04 | time 50.29s/100 (0.503s/step) | data 0.06s | compute 49.86s
+2026-01-31 15:01:15,833 | INFO | iter 1200 | loss 0.1311 | lr 2.00e-04 | time 50.14s/100 (0.501s/step) | data 0.05s | compute 49.74s
+2026-01-31 15:02:05,975 | INFO | iter 1300 | loss 0.1315 | lr 2.00e-04 | time 50.13s/100 (0.501s/step) | data 0.04s | compute 49.73s
+2026-01-31 15:02:56,115 | INFO | iter 1400 | loss 0.1252 | lr 2.00e-04 | time 50.15s/100 (0.501s/step) | data 0.04s | compute 49.74s
+2026-01-31 15:03:46,254 | INFO | iter 1500 | loss 0.1253 | lr 2.00e-04 | time 50.14s/100 (0.501s/step) | data 0.04s | compute 49.74s
+2026-01-31 15:04:36,393 | INFO | iter 1600 | loss 0.1154 | lr 2.00e-04 | time 50.14s/100 (0.501s/step) | data 0.05s | compute 49.73s
+2026-01-31 15:05:26,529 | INFO | iter 1700 | loss 0.1546 | lr 2.00e-04 | time 50.14s/100 (0.501s/step) | data 0.05s | compute 49.73s
+2026-01-31 15:06:16,680 | INFO | iter 1800 | loss 0.1144 | lr 2.00e-04 | time 50.16s/100 (0.502s/step) | data 0.04s | compute 49.75s
+2026-01-31 15:07:06,823 | INFO | iter 1900 | loss 0.1319 | lr 2.00e-04 | time 50.14s/100 (0.501s/step) | data 0.05s | compute 49.74s
+2026-01-31 15:07:56,977 | INFO | iter 2000 | loss 0.1416 | lr 2.00e-04 | time 50.15s/100 (0.501s/step) | data 0.04s | compute 49.75s
+2026-01-31 15:08:47,124 | INFO | iter 2100 | loss 0.1629 | lr 2.00e-04 | time 50.16s/100 (0.502s/step) | data 0.04s | compute 49.75s
+2026-01-31 15:09:37,258 | INFO | iter 2200 | loss 0.1092 | lr 2.00e-04 | time 50.13s/100 (0.501s/step) | data 0.04s | compute 49.73s
+2026-01-31 15:10:27,417 | INFO | iter 2300 | loss 0.1425 | lr 2.00e-04 | time 50.16s/100 (0.502s/step) | data 0.04s | compute 49.75s
+2026-01-31 15:11:17,549 | INFO | iter 2400 | loss 0.1007 | lr 2.00e-04 | time 50.14s/100 (0.501s/step) | data 0.04s | compute 49.74s
+2026-01-31 15:12:07,683 | INFO | iter 2500 | loss 0.1151 | lr 2.00e-04 | time 50.13s/100 (0.501s/step) | data 0.04s | compute 49.73s
+2026-01-31 15:12:57,816 | INFO | iter 2600 | loss 0.1101 | lr 2.00e-04 | time 50.13s/100 (0.501s/step) | data 0.04s | compute 49.72s
+2026-01-31 15:13:47,955 | INFO | iter 2700 | loss 0.1264 | lr 2.00e-04 | time 50.14s/100 (0.501s/step) | data 0.04s | compute 49.73s
+2026-01-31 15:14:40,108 | INFO | iter 2800 | loss 0.1020 | lr 2.00e-04 | time 52.15s/100 (0.522s/step) | data 2.45s | compute 49.34s
+2026-01-31 15:15:30,235 | INFO | iter 2900 | loss 0.1253 | lr 2.00e-04 | time 50.14s/100 (0.501s/step) | data 0.06s | compute 49.71s
+2026-01-31 15:16:20,383 | INFO | iter 3000 | loss 0.1247 | lr 2.00e-04 | time 50.13s/100 (0.501s/step) | data 0.06s | compute 49.72s
+2026-01-31 15:17:10,513 | INFO | iter 3100 | loss 0.1000 | lr 2.00e-04 | time 50.13s/100 (0.501s/step) | data 0.05s | compute 49.71s
+2026-01-31 15:18:00,646 | INFO | iter 3200 | loss 0.0893 | lr 2.00e-04 | time 50.14s/100 (0.501s/step) | data 0.05s | compute 49.72s
+2026-01-31 15:18:50,780 | INFO | iter 3300 | loss 0.1100 | lr 2.00e-04 | time 50.13s/100 (0.501s/step) | data 0.05s | compute 49.72s
+2026-01-31 15:19:40,904 | INFO | iter 3400 | loss 0.1039 | lr 2.00e-04 | time 50.12s/100 (0.501s/step) | data 0.05s | compute 49.71s
+2026-01-31 15:20:31,037 | INFO | iter 3500 | loss 0.1058 | lr 2.00e-04 | time 50.13s/100 (0.501s/step) | data 0.05s | compute 49.72s
+2026-01-31 15:21:21,203 | INFO | iter 3600 | loss 0.1035 | lr 2.00e-04 | time 50.16s/100 (0.502s/step) | data 0.05s | compute 49.75s
+2026-01-31 15:22:11,349 | INFO | iter 3700 | loss 0.1040 | lr 2.00e-04 | time 50.15s/100 (0.502s/step) | data 0.05s | compute 49.74s
+2026-01-31 15:23:01,478 | INFO | iter 3800 | loss 0.1113 | lr 2.00e-04 | time 50.13s/100 (0.501s/step) | data 0.05s | compute 49.72s
+2026-01-31 16:10:19,470 | INFO | Overfit check enabled: Rain1400=150 Snow100K=0 OTS_BETA=150 total=300 (no augmentation, eval on same pairs).
+2026-01-31 16:10:19,474 | INFO | All training pairs saved to: /determined/alluxio/qinbeijia/image_restoration2/outputs/opir_all_in_one/train_pairs.txt
+2026-01-31 16:10:19,500 | INFO | Train pairs: 300
+2026-01-31 16:10:19,501 | INFO | Val pairs: 300
+2026-01-31 16:27:35,524 | INFO | Overfit check enabled: Rain1400=150 Snow100K=0 OTS_BETA=150 total=300 (no augmentation, eval on same pairs).
+2026-01-31 16:27:35,526 | INFO | All training pairs saved to: /determined/alluxio/qinbeijia/image_restoration2/outputs/opir_all_in_one/train_pairs.txt
+2026-01-31 16:27:35,547 | INFO | Train pairs: 300
+2026-01-31 16:27:35,547 | INFO | Val pairs: 300
+2026-01-31 16:32:54,308 | INFO | Overfit check enabled: Rain1400=150 Snow100K=0 OTS_BETA=150 total=300 (no augmentation, eval on same pairs).
+2026-01-31 16:32:54,310 | INFO | All training pairs saved to: /determined/alluxio/qinbeijia/image_restoration2/outputs/opir_all_in_one/train_pairs.txt
+2026-01-31 16:32:54,324 | INFO | Train pairs: 300
+2026-01-31 16:32:54,324 | INFO | Val pairs: 300
+2026-01-31 16:33:40,099 | INFO | Overfit check enabled: Rain1400=150 Snow100K=0 OTS_BETA=150 total=300 (no augmentation, eval on same pairs).
+2026-01-31 16:33:40,101 | INFO | All training pairs saved to: /determined/alluxio/qinbeijia/image_restoration2/outputs/opir_all_in_one/train_pairs.txt
+2026-01-31 16:33:40,110 | INFO | Train pairs: 300
+2026-01-31 16:33:40,111 | INFO | Val pairs: 300
+2026-01-31 16:34:54,013 | INFO | iter 100 | loss 0.2042 | lr 2.00e-04 | time 69.02s/100 (0.690s/step) | data 23.26s | compute 45.71s
+2026-01-31 16:36:01,960 | INFO | iter 200 | loss 0.1461 | lr 2.00e-04 | time 67.94s/100 (0.679s/step) | data 21.52s | compute 46.06s
+2026-01-31 16:37:09,634 | INFO | iter 300 | loss 0.1549 | lr 2.00e-04 | time 67.67s/100 (0.677s/step) | data 21.19s | compute 46.11s
+2026-01-31 16:38:17,654 | INFO | iter 400 | loss 0.1377 | lr 2.00e-04 | time 68.02s/100 (0.680s/step) | data 21.51s | compute 46.14s
+2026-01-31 16:39:25,258 | INFO | iter 500 | loss 0.1222 | lr 2.00e-04 | time 67.60s/100 (0.676s/step) | data 21.06s | compute 46.18s
+2026-01-31 16:40:32,532 | INFO | iter 600 | loss 0.1209 | lr 2.00e-04 | time 67.28s/100 (0.673s/step) | data 20.80s | compute 46.11s
+2026-01-31 18:13:52,766 | INFO | iter 700 | loss 0.1196 | lr 2.00e-04 | time 5600.24s/100 (56.002s/step) | data 21.09s | compute 45.57s
+2026-01-31 18:14:59,399 | INFO | iter 800 | loss 0.1201 | lr 2.00e-04 | time 66.63s/100 (0.666s/step) | data 20.61s | compute 45.65s
+2026-01-31 18:16:06,951 | INFO | iter 900 | loss 0.1306 | lr 2.00e-04 | time 67.56s/100 (0.676s/step) | data 21.14s | compute 46.05s
+2026-01-31 18:17:16,510 | INFO | iter 1000 | loss 0.1067 | lr 2.00e-04 | time 69.56s/100 (0.696s/step) | data 23.08s | compute 46.12s
+2026-01-31 18:18:23,939 | INFO | iter 1100 | loss 0.1115 | lr 2.00e-04 | time 67.42s/100 (0.674s/step) | data 20.95s | compute 46.11s
+2026-01-31 18:19:32,125 | INFO | iter 1200 | loss 0.0958 | lr 2.00e-04 | time 68.18s/100 (0.682s/step) | data 21.63s | compute 46.13s
+2026-01-31 18:20:40,163 | INFO | iter 1300 | loss 0.0909 | lr 2.00e-04 | time 68.04s/100 (0.680s/step) | data 21.56s | compute 46.11s
+2026-01-31 18:21:48,007 | INFO | iter 1400 | loss 0.1074 | lr 2.00e-04 | time 67.85s/100 (0.679s/step) | data 21.35s | compute 46.13s
+2026-01-31 18:22:55,504 | INFO | iter 1500 | loss 0.1002 | lr 2.00e-04 | time 67.49s/100 (0.675s/step) | data 20.99s | compute 46.14s
+2026-01-31 18:24:02,768 | INFO | iter 1600 | loss 0.0971 | lr 2.00e-04 | time 67.26s/100 (0.673s/step) | data 20.74s | compute 46.14s
+2026-01-31 18:25:10,987 | INFO | iter 1700 | loss 0.0911 | lr 2.00e-04 | time 68.22s/100 (0.682s/step) | data 21.73s | compute 46.09s
+2026-01-31 18:26:18,790 | INFO | iter 1800 | loss 0.0903 | lr 2.00e-04 | time 67.81s/100 (0.678s/step) | data 21.33s | compute 46.10s
+2026-01-31 18:27:28,453 | INFO | iter 1900 | loss 0.0933 | lr 2.00e-04 | time 69.66s/100 (0.697s/step) | data 23.18s | compute 46.11s
+2026-01-31 18:28:36,056 | INFO | iter 2000 | loss 0.0715 | lr 2.00e-04 | time 67.60s/100 (0.676s/step) | data 21.12s | compute 46.12s
+2026-01-31 18:29:43,924 | INFO | iter 2100 | loss 0.0864 | lr 2.00e-04 | time 67.86s/100 (0.679s/step) | data 21.37s | compute 46.09s
+2026-01-31 18:30:52,265 | INFO | iter 2200 | loss 0.0752 | lr 2.00e-04 | time 68.35s/100 (0.683s/step) | data 21.82s | compute 46.14s
+2026-01-31 18:32:00,362 | INFO | iter 2300 | loss 0.0786 | lr 2.00e-04 | time 68.10s/100 (0.681s/step) | data 21.57s | compute 46.14s
+2026-01-31 18:33:08,594 | INFO | iter 2400 | loss 0.0735 | lr 2.00e-04 | time 68.24s/100 (0.682s/step) | data 21.75s | compute 46.11s
+2026-01-31 18:34:15,933 | INFO | iter 2500 | loss 0.0750 | lr 2.00e-04 | time 67.33s/100 (0.673s/step) | data 20.83s | compute 46.12s
+2026-01-31 18:35:23,441 | INFO | iter 2600 | loss 0.0845 | lr 2.00e-04 | time 67.51s/100 (0.675s/step) | data 21.00s | compute 46.14s
+2026-01-31 18:36:31,503 | INFO | iter 2700 | loss 0.0699 | lr 2.00e-04 | time 68.06s/100 (0.681s/step) | data 21.53s | compute 46.15s
+2026-01-31 18:37:41,460 | INFO | iter 2800 | loss 0.0733 | lr 2.00e-04 | time 69.96s/100 (0.700s/step) | data 23.41s | compute 46.17s
+2026-01-31 18:38:49,096 | INFO | iter 2900 | loss 0.0781 | lr 2.00e-04 | time 67.63s/100 (0.676s/step) | data 21.07s | compute 46.16s
+2026-01-31 18:39:56,785 | INFO | iter 3000 | loss 0.0878 | lr 2.00e-04 | time 67.69s/100 (0.677s/step) | data 21.20s | compute 46.11s
+2026-01-31 18:41:04,450 | INFO | iter 3100 | loss 0.0789 | lr 2.00e-04 | time 67.67s/100 (0.677s/step) | data 21.24s | compute 46.06s
+2026-01-31 18:42:12,591 | INFO | iter 3200 | loss 0.0700 | lr 2.00e-04 | time 68.14s/100 (0.681s/step) | data 21.58s | compute 46.17s
+2026-01-31 18:43:20,074 | INFO | iter 3300 | loss 0.0698 | lr 2.00e-04 | time 67.48s/100 (0.675s/step) | data 20.98s | compute 46.14s
+2026-01-31 18:44:27,607 | INFO | iter 3400 | loss 0.0711 | lr 2.00e-04 | time 67.53s/100 (0.675s/step) | data 20.98s | compute 46.16s
+2026-01-31 18:45:35,074 | INFO | iter 3500 | loss 0.0611 | lr 2.00e-04 | time 67.47s/100 (0.675s/step) | data 20.90s | compute 46.17s
+2026-01-31 18:46:42,806 | INFO | iter 3600 | loss 0.0632 | lr 2.00e-04 | time 67.74s/100 (0.677s/step) | data 21.27s | compute 46.11s
+2026-01-31 18:47:51,955 | INFO | iter 3700 | loss 0.0649 | lr 2.00e-04 | time 69.15s/100 (0.692s/step) | data 22.63s | compute 46.15s
+2026-01-31 18:48:59,173 | INFO | iter 3800 | loss 0.0653 | lr 2.00e-04 | time 67.20s/100 (0.672s/step) | data 20.69s | compute 46.15s
+2026-01-31 18:50:06,796 | INFO | iter 3900 | loss 0.0754 | lr 2.00e-04 | time 67.64s/100 (0.676s/step) | data 21.08s | compute 46.19s
+2026-01-31 18:51:15,004 | INFO | iter 4000 | loss 0.0667 | lr 2.00e-04 | time 68.20s/100 (0.682s/step) | data 21.71s | compute 46.14s
+2026-01-31 18:52:22,675 | INFO | iter 4100 | loss 0.0636 | lr 2.00e-04 | time 67.67s/100 (0.677s/step) | data 21.14s | compute 46.16s
+2026-01-31 18:53:30,407 | INFO | iter 4200 | loss 0.0606 | lr 2.00e-04 | time 67.74s/100 (0.677s/step) | data 21.19s | compute 46.16s
+2026-01-31 18:54:37,909 | INFO | iter 4300 | loss 0.0708 | lr 2.00e-04 | time 67.49s/100 (0.675s/step) | data 21.00s | compute 46.11s
+2026-01-31 18:55:45,381 | INFO | iter 4400 | loss 0.0594 | lr 2.00e-04 | time 67.47s/100 (0.675s/step) | data 20.96s | compute 46.14s
+2026-01-31 18:56:53,225 | INFO | iter 4500 | loss 0.0648 | lr 2.00e-04 | time 67.84s/100 (0.678s/step) | data 21.36s | compute 46.12s
+2026-01-31 18:58:03,112 | INFO | iter 4600 | loss 0.0625 | lr 2.00e-04 | time 69.89s/100 (0.699s/step) | data 23.35s | compute 46.15s
+2026-01-31 18:59:10,382 | INFO | iter 4700 | loss 0.0692 | lr 2.00e-04 | time 67.27s/100 (0.673s/step) | data 20.80s | compute 46.11s
+2026-01-31 19:00:17,743 | INFO | iter 4800 | loss 0.0688 | lr 2.00e-04 | time 67.36s/100 (0.674s/step) | data 20.83s | compute 46.17s
+2026-01-31 19:01:25,436 | INFO | iter 4900 | loss 0.0591 | lr 2.00e-04 | time 67.69s/100 (0.677s/step) | data 21.21s | compute 46.10s
+2026-01-31 19:02:33,066 | INFO | iter 5000 | loss 0.0605 | lr 2.00e-04 | time 67.64s/100 (0.676s/step) | data 21.15s | compute 46.12s
+2026-01-31 19:03:40,952 | INFO | iter 5100 | loss 0.0700 | lr 2.00e-04 | time 67.87s/100 (0.679s/step) | data 20.86s | compute 46.12s
+2026-01-31 19:04:48,429 | INFO | iter 5200 | loss 0.0657 | lr 2.00e-04 | time 67.48s/100 (0.675s/step) | data 21.02s | compute 46.10s
+2026-01-31 19:05:56,366 | INFO | iter 5300 | loss 0.0607 | lr 2.00e-04 | time 67.94s/100 (0.679s/step) | data 21.46s | compute 46.10s
+2026-01-31 19:07:03,780 | INFO | iter 5400 | loss 0.0596 | lr 2.00e-04 | time 67.41s/100 (0.674s/step) | data 20.91s | compute 46.14s
+2026-01-31 19:08:11,945 | INFO | iter 5500 | loss 0.0677 | lr 2.00e-04 | time 68.18s/100 (0.682s/step) | data 21.67s | compute 46.14s
+2026-01-31 19:09:19,449 | INFO | iter 5600 | loss 0.0622 | lr 2.00e-04 | time 67.50s/100 (0.675s/step) | data 21.02s | compute 46.12s
+2026-01-31 19:10:26,582 | INFO | iter 5700 | loss 0.0674 | lr 2.00e-04 | time 67.13s/100 (0.671s/step) | data 20.65s | compute 46.12s
+2026-01-31 19:11:34,354 | INFO | iter 5800 | loss 0.0634 | lr 2.00e-04 | time 67.77s/100 (0.678s/step) | data 21.33s | compute 46.07s
+2026-01-31 19:12:41,874 | INFO | iter 5900 | loss 0.0632 | lr 2.00e-04 | time 67.51s/100 (0.675s/step) | data 21.12s | compute 46.03s
+2026-01-31 19:13:48,536 | INFO | iter 6000 | loss 0.0599 | lr 2.00e-04 | time 66.67s/100 (0.667s/step) | data 20.16s | compute 46.12s
+2026-01-31 19:14:55,272 | INFO | iter 6100 | loss 0.0572 | lr 2.00e-04 | time 66.74s/100 (0.667s/step) | data 20.27s | compute 46.10s
+2026-01-31 19:16:02,423 | INFO | iter 6200 | loss 0.0611 | lr 2.00e-04 | time 67.16s/100 (0.672s/step) | data 20.65s | compute 46.12s
+2026-01-31 19:17:09,757 | INFO | iter 6300 | loss 0.0517 | lr 2.00e-04 | time 67.33s/100 (0.673s/step) | data 20.87s | compute 46.10s
+2026-01-31 19:18:18,797 | INFO | iter 6400 | loss 0.0567 | lr 2.00e-04 | time 69.04s/100 (0.690s/step) | data 22.54s | compute 46.12s
+2026-01-31 19:19:26,394 | INFO | iter 6500 | loss 0.0688 | lr 2.00e-04 | time 67.59s/100 (0.676s/step) | data 21.13s | compute 46.08s
+2026-01-31 19:20:34,177 | INFO | iter 6600 | loss 0.0558 | lr 2.00e-04 | time 67.78s/100 (0.678s/step) | data 21.24s | compute 46.16s
+2026-01-31 19:21:41,795 | INFO | iter 6700 | loss 0.0584 | lr 2.00e-04 | time 67.61s/100 (0.676s/step) | data 21.11s | compute 46.12s
+2026-01-31 19:22:49,952 | INFO | iter 6800 | loss 0.0667 | lr 2.00e-04 | time 68.16s/100 (0.682s/step) | data 21.70s | compute 46.08s
+2026-01-31 19:23:57,921 | INFO | iter 6900 | loss 0.0529 | lr 2.00e-04 | time 67.97s/100 (0.680s/step) | data 21.48s | compute 46.12s
+2026-01-31 19:25:05,667 | INFO | iter 7000 | loss 0.0505 | lr 2.00e-04 | time 67.75s/100 (0.678s/step) | data 21.22s | compute 46.16s
+2026-01-31 19:26:13,763 | INFO | iter 7100 | loss 0.0610 | lr 2.00e-04 | time 68.09s/100 (0.681s/step) | data 21.59s | compute 46.14s
+2026-01-31 19:27:21,812 | INFO | iter 7200 | loss 0.0625 | lr 2.00e-04 | time 68.06s/100 (0.681s/step) | data 21.55s | compute 46.14s
+2026-01-31 19:28:31,396 | INFO | iter 7300 | loss 0.0641 | lr 2.00e-04 | time 69.57s/100 (0.696s/step) | data 23.12s | compute 46.07s
+2026-01-31 19:29:39,519 | INFO | iter 7400 | loss 0.0605 | lr 2.00e-04 | time 68.13s/100 (0.681s/step) | data 21.69s | compute 46.07s
+2026-01-31 19:30:47,275 | INFO | iter 7500 | loss 0.0582 | lr 2.00e-04 | time 67.76s/100 (0.678s/step) | data 21.27s | compute 46.12s
+2026-01-31 19:31:55,168 | INFO | iter 7600 | loss 0.0661 | lr 2.00e-04 | time 67.89s/100 (0.679s/step) | data 21.32s | compute 46.19s
+2026-01-31 19:33:03,123 | INFO | iter 7700 | loss 0.0624 | lr 2.00e-04 | time 67.95s/100 (0.680s/step) | data 21.42s | compute 46.15s
+2026-01-31 19:34:11,205 | INFO | iter 7800 | loss 0.0486 | lr 2.00e-04 | time 68.09s/100 (0.681s/step) | data 21.49s | compute 46.21s
+2026-01-31 19:35:18,936 | INFO | iter 7900 | loss 0.0609 | lr 2.00e-04 | time 67.73s/100 (0.677s/step) | data 21.23s | compute 46.12s
+2026-01-31 19:45:40,462 | INFO | iter 8000 | loss 0.0602 | lr 2.00e-04 | time 621.53s/100 (6.215s/step) | data 21.21s | compute 45.70s

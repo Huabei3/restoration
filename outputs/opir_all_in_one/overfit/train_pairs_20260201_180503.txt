@@ -1,0 +1,17 @@
+# args
+config: configs/opir_all_in_one_overfit.yaml
+device: cuda
+resume: None
+amp: False
+overfit_check: True
+num_pairs: 10
+/determined/alluxio/public/Image_Restoration/public_datasets/derain/Rain1400/training/rainy_image/740_7.jpg /determined/alluxio/public/Image_Restoration/public_datasets/derain/Rain1400/training/ground_truth/740.jpg 0
+/determined/alluxio/public/Image_Restoration/public_datasets/derain/Rain1400/training/rainy_image/474_14.jpg /determined/alluxio/public/Image_Restoration/public_datasets/derain/Rain1400/training/ground_truth/474.jpg 0
+/determined/alluxio/public/Image_Restoration/public_datasets/derain/Rain1400/training/rainy_image/714_14.jpg /determined/alluxio/public/Image_Restoration/public_datasets/derain/Rain1400/training/ground_truth/714.jpg 0
+/determined/alluxio/public/Image_Restoration/public_datasets/derain/Rain1400/training/rainy_image/277_9.jpg /determined/alluxio/public/Image_Restoration/public_datasets/derain/Rain1400/training/ground_truth/277.jpg 0
+/determined/alluxio/public/Image_Restoration/public_datasets/derain/Rain1400/training/rainy_image/689_9.jpg /determined/alluxio/public/Image_Restoration/public_datasets/derain/Rain1400/training/ground_truth/689.jpg 0
+/determined/alluxio/public/Image_Restoration/public_datasets/dehaze/RESIDE/OTS_BETA/haze/3208_0.9_0.2.jpg /determined/alluxio/public/Image_Restoration/public_datasets/dehaze/RESIDE/OTS_BETA/clear/3208.jpg 2
+/determined/alluxio/public/Image_Restoration/public_datasets/dehaze/RESIDE/OTS_BETA/haze/3840_0.85_0.16.jpg /determined/alluxio/public/Image_Restoration/public_datasets/dehaze/RESIDE/OTS_BETA/clear/3840.jpg 2
+/determined/alluxio/public/Image_Restoration/public_datasets/dehaze/RESIDE/OTS_BETA/haze/6713_0.8_0.2.jpg /determined/alluxio/public/Image_Restoration/public_datasets/dehaze/RESIDE/OTS_BETA/clear/6713.jpg 2
+/determined/alluxio/public/Image_Restoration/public_datasets/dehaze/RESIDE/OTS_BETA/haze/1123_0.8_0.04.jpg /determined/alluxio/public/Image_Restoration/public_datasets/dehaze/RESIDE/OTS_BETA/clear/1123.jpg 2
+/determined/alluxio/public/Image_Restoration/public_datasets/dehaze/RESIDE/OTS_BETA/haze/6783_0.95_0.2.jpg /determined/alluxio/public/Image_Restoration/public_datasets/dehaze/RESIDE/OTS_BETA/clear/6783.jpg 2

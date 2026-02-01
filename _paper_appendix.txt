@@ -1,0 +1,100 @@
+0881: pp. 695–704, 2018.
+0882: Zhang, H., Sindagi, V . A., and Patel, V . M. Image de-
+0883: raining using a conditional generative adversarial network.
+0884: TCSVT, 30:3943–3956, 2017.
+0885: Zhang, M. and Gunturk, B. K. Multiresolution bilateral fil-
+0886: tering for image denoising.IEEE Transactions on Image
+0887: Processing, 17(12):2324–2333, 2008.
+0888: Zhang, X., Ma, J., Wang, G., Zhang, Q., Zhang, H., and
+0889: Zhang, L. Perceive-ir: Learning to perceive degradation
+0890: better for all-in-one image restoration.IEEE Transactions
+0891: on Image Processing, pp. 1–1, 2025.
+0892: 11
+0893: 
+0894: --- Page 12 ---
+0895: From Physical Degradation Models to Task-Aware All-in-One Image Restoration
+0896: A. Loss Function
+0897: Consistent with prior work, we optimize OPIR jointly in the spatial and frequency domains. The overall objective function
+0898: is formulated as:
+0899: L=3X
+0900: i=1(Lc(ˆJi,I) +δL e(ˆJi,I)
+0901: +λL f(ˆJi,I)
+0902: Lc=q
+0903: ||ˆJi−I||2+ϵ2
+0904: Le=q
+0905: ||△ˆJi− △I||2+ϵ2
+0906: Lf=||F( ˆJi)− F( I)|| 1(22)
+0907: where iindexes the input–output image pairs, and Iidenotes the corresponding ground-truth images. Lcis the Charbonnier
+0908: loss, with the constant ϵempirically set to 0.001 in all experiments. Leis an edge-aware loss, where △denotes the
+0909: Laplacian operator, encouraging accurate reconstruction of high-frequency structures. Lfrepresents the frequency-domain
+0910: loss, in which F(·) denotes the fast Fourier transform. The weighting factors λandδare set to 0.1and0.05, respectively,
+0911: following (Zamir et al., 2021; Cui et al., 2023a).
+0912: B. More Experiments
+0913: B.1. Experimental Setup
+0914: Datasets.For the task-aligned setting, we train the deraining model using 13,712 paired clean–rain images collected from
+0915: multiple datasets (Yang et al., 2016; Zhang et al., 2017; Fu et al., 2017; Li et al., 2016). The trained OPIR is evaluated
+0916: on several benchmark test sets, including Rain100H (Yang et al., 2016), Rain100L (Yang et al., 2016), Test100 (Zhang
+0917: et al., 2017), and Test1200 (Zhang & Patel, 2018). For desnowing evaluation, we adopt the Snow100K (Liu et al., 2018),
+0918: SRRS (Chen et al., 2020), and CSD (Chen et al., 2021) datasets. To ensure consistency with the training strategy of previous
+0919: work (Cui et al., 2023a), we randomly sample 2,500 image pairs for training and 2,000 images for evaluation. For dehazing,
+0920: we assess the performance of our OPIR on daytime synthetic datasets from RESIDE (Li et al., 2018), which include the
+0921: indoor training set (ITS), the outdoor training set (OTS), and the synthetic objective testing set (SOTS). The model is
+0922: trained separately on ITS and OTS, and then evaluated on the corresponding SOTS-Indoor and SOTS-Outdoor test sets,
+0923: each containing 500 paired images.
+0924: For the all-in-one setting, we combine the above image restoration datasets to construct a unified training set. During
+0925: evaluation, we use Test100 (Zhang et al., 2017) for deraining, Snow100K (Liu et al., 2018) for desnowing, and SOTS-
+0926: Outdoor (Li et al., 2018) for dehazing.
+0927: Training details.All models are optimized using the Adam optimizer (Kingma & Ba, 2014) with β1= 0.9 andβ2= 0.999 .
+0928: The learning rate is initialized at 2×10−4and progressively reduced to 1×10−7according to a cosine annealing
+0929: strategy (Loshchilov & Hutter, 2016). During training, we randomly crop 256×256 patches with a batch size of 32 and
+0930: train the models for 4×105iterations. Horizontal and vertical flipping are applied for data augmentation. To ensure fair
+0931: comparisons, all deep learning-based baselines are fine-tuned or retrained following the hyperparameter configurations
+0932: reported in their original works.
+0933: B.2. EfDeRain+ (Guo et al., 2025b) vs. OPIR
+0934: EfDeRain+ (Guo et al., 2025b) tackles the limitations of naive cascaded predictive filtering by introducing an uncertainty
+0935: map derived from the statistics of predicted kernels, which enables a second-stage refinement that focuses on regions that
+0936: are difficult to reconstruct. While this strategy is effective for single-task deraining, it remains inherently task-specific. Both
+0937: predictive networks are trained exclusively for rain removal, and the uncertainty formulation is based on assumptions about
+0938: kernel weight distributions that are closely coupled with rain streak characteristics. Consequently, extending EfDeRain+ (Guo
+0939: et al., 2025b) to other restoration tasks requires retraining separate models, which restricts its general applicability.
+0940: In contrast, OPIR reformulates cascaded predictive filtering as a unified inverse operator learning framework rather than
+0941: a task-dependent refinement scheme. Instead of learning independent predictive filters for different degradations, OPIR
+0942: 12
+0943: 
+0944: --- Page 13 ---
+0945: From Physical Degradation Models to Task-Aware All-in-One Image Restoration
+0946: models a shared base inverse operator that is explicitly modulated by a task-aware module. Task information is injected
+0947: directly at the operator level through lightweight, task-conditioned modulation, allowing a single backbone network to
+0948: adapt its inverse behavior across heterogeneous restoration tasks. This design enables OPIR to capture degradation-specific
+0949: characteristics while maintaining parameter efficiency and strong cross-task generalization.
+0950: A further distinction lies in uncertainty modeling. EfDeRain+ (Guo et al., 2025b) estimates uncertainty by averaging
+0951: predicted kernel weights, motivated by the observation that rain-corrupted pixels often exhibit characteristic positive–negative
+0952: weight patterns. Although effective for deraining, this formulation implicitly depends on task-specific kernel distributions.
+0953: In contrast, OPIR defines uncertainty directly from the magnitude of the predicted inverse operator, reflecting the strength of
+0954: local dependencies required to reconstruct each pixel. This operator-centric uncertainty formulation is task-agnostic and
+0955: characterizes reconstruction difficulty from a physical perspective, making it applicable to a broader range of degradations
+0956: beyond rain.
+0957: The role of the two-stage design also differs fundamentally between the two methods. In EfDeRain+ (Guo et al., 2025b),
+0958: cascaded filtering serves as a heuristic refinement step in which the second stage compensates for residual rain artifacts. In
+0959: OPIR, the two stages correspond to progressive inverse operator estimation. The first stage produces an initial task-aware
+0960: restoration together with an uncertainty map, while the second stage re-estimates the inverse operator conditioned on both
+0961: the intermediate result and the uncertainty. This leads to a principled, uncertainty-guided operator refinement process rather
+0962: than repeated filtering.
+0963: Finally, although both approaches employ weight-sharing multi-scale dilated filtering for computational efficiency,
+0964: EfDeRain+ (Guo et al., 2025b) applies this strategy within a single-task deraining pipeline. OPIR integrates multi-
+0965: scale filtering into a task-aware inverse operator framework, enabling adaptive receptive field selection at the pixel level
+0966: while preserving low computational complexity. Moreover, OPIR generates offsets for all scales within a single loop,
+0967: performs multi-scale convolution in parallel, and further reduces redundant computation through learnable fusion weights.
+0968: Table 7.Ablation study on EfDeRain+ (Guo et al., 2025b).
+0969: Method PSNR△PSNR
+0970: EfDeRain+ (Guo et al., 2025b) 31.46 -
+0971: add Task-aware module 33.11 + 1.65 dB
+0972: replace with Multi-scale kernel 31.75 + 0.29 dB
+0973: replace with Multi-scale kernel + Task-aware module 33.69 + 2.23 dB
+0974: To further demonstrate the advantages of our approach, we adopt EfDeRain+ (Guo et al., 2025b) as the baseline and
+0975: progressively replace or incorporate the modules proposed in this paper. This controlled modification strategy allows us to
+0976: directly assess the effectiveness of each component.
+0977: Table 7 reports an ablation study based on EfDeRain+ (Guo et al., 2025b), analyzing the contributions of task-aware inverse
+0978: operator modeling and multi-scale kernel design. Introducing the task-aware module alone leads to a substantial performance
+0979: gain of +1.65 dB, which clearly surpasses the improvement obtained by replacing the single-scale kernel with a multi-scale
+0980: kernel (+0.29 dB). This observation suggests that explicitly modulating the predicted inverse operator according to task

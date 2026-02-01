@@ -1,0 +1,16 @@
+2026-02-01 10:22:43,703 | INFO | Overfit check enabled: Rain1400=150 Snow100K=0 OTS_BETA=150 total=300 (no augmentation, eval on same pairs).
+2026-02-01 10:22:43,767 | INFO | All training pairs saved to: /determined/alluxio/qinbeijia/image_restoration2/outputs/opir_all_in_one/overfit/train_pairs.txt
+2026-02-01 10:22:43,767 | INFO | Train pairs: 300
+2026-02-01 10:22:43,767 | INFO | Val pairs: 300
+2026-02-01 18:05:03,097 | INFO | Overfit check enabled: Rain1400=5 Snow100K=0 OTS_BETA=5 total=10 (no augmentation, eval on same pairs).
+2026-02-01 18:05:03,098 | INFO | All training pairs saved to: /determined/alluxio/qinbeijia/image_restoration2/outputs/opir_all_in_one/overfit/train_pairs_20260201_180503.txt
+2026-02-01 18:05:03,098 | INFO | Train pairs: 10
+2026-02-01 18:05:03,098 | INFO | Val pairs: 10
+2026-02-01 18:10:58,646 | INFO | Overfit check enabled: Rain1400=5 Snow100K=0 OTS_BETA=5 total=10 (no augmentation, eval on same pairs).
+2026-02-01 18:10:58,648 | INFO | All training pairs saved to: /determined/alluxio/qinbeijia/image_restoration2/outputs/opir_all_in_one/overfit/train_pairs_20260201_181058.txt
+2026-02-01 18:10:58,655 | INFO | Train pairs: 10
+2026-02-01 18:10:58,655 | INFO | Val pairs: 10
+2026-02-01 18:12:11,723 | INFO | Overfit check enabled: Rain1400=2 Snow100K=0 OTS_BETA=2 total=4 (no augmentation, eval on same pairs).
+2026-02-01 18:12:11,725 | INFO | All training pairs saved to: /determined/alluxio/qinbeijia/image_restoration2/outputs/opir_all_in_one/overfit/train_pairs_20260201_181211.txt
+2026-02-01 18:12:11,743 | INFO | Train pairs: 4
+2026-02-01 18:12:11,743 | INFO | Val pairs: 4

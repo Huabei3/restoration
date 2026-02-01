@@ -1,0 +1,41 @@
+setting: all_in_one
+seed: 42
+dataset_root: /determined/alluxio/public/Image_Restoration/public_datasets
+
+model:
+  num_tasks: 3
+  task_embed_dim: 16
+  kpn_base_channels: 32
+  kpn_depth: 4
+  kernel_size: 3
+  scales: [1, 2, 3]
+
+loss:
+  edge_weight: 0.05
+  freq_weight: 0.1
+  eps: 0.001
+
+train:
+  crop_size: 256
+  batch_size: 32
+  num_workers: 16
+  max_iters: 400000
+  lr: 0.0002
+  min_lr: 0.0000001
+  log_interval: 100
+  save_interval: 5000
+  output_dir: "outputs/opir_all_in_one"
+
+datasets:
+  task_map:
+    derain: 0
+    desnow: 1
+    dehaze: 2
+  train:
+    derain: ["Rain1400", "Rain13K", "Outdoor-Rain", "LHP-Rain", "GT-RAIN"]
+    desnow: ["Snow100K", "SRRS", "CSD"]
+    dehaze: ["OTS_BETA"]
+  eval:
+    derain: ["Rain100H", "Rain100L", "Test100", "Test1200"]
+    desnow: ["Snow100K"]
+    dehaze: ["SOTS-Outdoor"]

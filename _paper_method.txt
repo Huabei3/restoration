@@ -1,0 +1,192 @@
+0238: 3. Method
+0239: 3.1. Problem Definition
+0240: As shown in Eq. 1, the restoration objective is to estimate J
+0241: fromIunder unknown and task-specific degradation mech-
+0242: anisms. The modeling of degradation varies across different
+0243: restoration tasks. Deraining is typically modeled as an addi-
+0244: tive process:
+0245: I=J+KX
+0246: k=1Rk (2)
+0247: where Rkdenotes individual rain streak components.
+0248: Desnowing explicitly accounts for occlusion effects through
+0249: a masking mechanism:
+0250: I=M⊙S+ (1−M)⊙J(3)
+0251: where Mrepresents the snow mask and Sdenotes snow par-
+0252: ticles. Dehazing follows the atmospheric scattering model:
+0253: I(x) =J(x), t(x) +A
+0254: 1−t(x)
+0255: (4)
+0256: where t(x) is the transmission map and Adenotes the global
+0257: atmospheric light. Despite their different formulations,
+0258: these degradation models can be unified as:
+0259: I=H tJ+b t (5)
+0260: where Htrepresents a task-dependent degradation operator
+0261: andbtdenotes a bias term. Under this unified view, de-
+0262: raining, desnowing, and dehazing can all be interpreted as
+0263: inverse problems with unknown degradation operators.
+0264: Although the degradation operators differ across tasks,
+0265: their corresponding bias terms are often strongly correlated.
+0266: Therefore, we adopt a joint prediction strategy. Instead of ex-
+0267: plicitly estimating Htandbt, we directly learn a task-aware
+0268: inverse mapping:
+0269: ˆJ=G(I;θ t)(6)
+0270: whereG(·) denotes a shared restoration backbone modulated
+0271: by task-aware parameters θt. From an operator-learning per-
+0272: spective, the model learns a family of inverse operators
+0273: 3
+0274: 
+0275: --- Page 4 ---
+0276: From Physical Degradation Models to Task-Aware All-in-One Image Restoration
+0277: Figure 3.The overall architecture of the proposed OPIR is com-
+0278: posed of two stages.
+0279: Gt≈ D−1
+0280: t. Accordingly, image restoration can be formu-
+0281: lated as the following optimization problem:
+0282: min||G(I;θ t)−J||(7)
+0283: To further enhance restoration performance, as shown in
+0284: Figure 3, we design a two-stage strategy. In the first stage,
+0285: the model predicts not only the inverse mapping but also
+0286: an uncertainty estimation map. In the second stage, this
+0287: uncertainty map is leveraged to focus on severely degraded
+0288: regions, enabling an all-in-one restoration framework across
+0289: diverse degradation types. Accordingly, Eq. (6)can be
+0290: rewritten as:
+0291: ˆJ=G 2
+0292: G1(I;θ t1);θt2
+0293: (8)
+0294: In this paper, our objective is to learn G1(·)andG2(·). The
+0295: functions G1(·)andG2(·)share the same network architec-
+0296: ture and are defined as:
+0297: G1(I;θ t) = TAIOM(I)
+0298: =
+0299: KPN(I)⊗TAM(I)
+0300: *⃝I(9)
+0301: where TAIOM denotes the task-aware inverse operator mod-
+0302: eling. Here, KPN refers to the kernel prediction network
+0303: implemented with a U-Net (Chen et al., 2022) architecture,
+0304: and TAM represents the task-aware module.
+0305: 3.2. Task-Aware Inverse Operator Modeling
+0306: Different restoration tasks correspond to distinct physical
+0307: degradation processes, requiring specialized inverse opera-
+0308: tors. Rather than learning independent operators for each
+0309: task, we introduce a task-aware modulation mechanism to
+0310: adapt a shared predicted operator. Specifically, a lightweight
+0311: task-aware module T(·) modulates the base operator using
+0312: task-specific parametersθ t:
+0313: ˜K=T(K;θ t) =KPN(I)⊗TAM(I)(10)
+0314: where KPN(·) denotes the kernel prediction network and
+0315: TAM(·) the task-aware module. This design allows a sin-
+0316: gle backbone to predict operators while maintaining task-
+0317: specific adaptability with minimal overhead.To improve restoration reliability, we estimate per-pixel re-
+0318: construction uncertainty from the predicted operator. For
+0319: pixel p, the uncertainty score is computed as the mean ab-
+0320: solute value of kernel weights in its local neighborhood
+0321: N(p):
+0322: UM(p) =1
+0323: k2X
+0324: q∈N(p)|Kp(q)|(11)
+0325: yielding an uncertainty map UM∈RH×Wthat highlights
+0326: regions difficult to reconstruct and serves as guidance in the
+0327: refinement stage. Based on this formulation, we adopt a
+0328: two-stage inverse operator modeling strategy. In the first
+0329: stage, the task-aware operator produces an initial restoration
+0330: ˆJ1along with the uncertainty map:
+0331: ˆJ1=˜K1*⃝I(12)
+0332: In the second stage, the same network refines the restoration
+0333: conditioned on the intermediate result and uncertainty map:
+0334: ˆJ2=˜K2*⃝ˆJ1,
+0335: ˜K2=T(K 2;θt2) =KPN( ˆJ1c⃝UM)⊗TAM( ˆJ1)
+0336: (13)
+0337: By explicitly modeling task-awareness and uncertainty-
+0338: guided refinement, the proposed TAIOM captures
+0339: degradation-specific characteristics while generalizing
+0340: across diverse tasks.
+0341: Furthermore, for degradations that span large regions, a
+0342: small receptive field may fail to capture sufficient clean
+0343: context, whereas larger kernels can leverage distant pixels
+0344: to enhance reconstruction quality. This observation natu-
+0345: rally motivates a multi-scale filtering formulation. Follow-
+0346: ing (Guo et al., 2025b), we employ a multi-scale filtering
+0347: strategy that decouples kernel size from kernel parameters,
+0348: significantly reducing computational complexity. To re-
+0349: cover a clean image ˆJfrom an observed degraded image
+0350: I∈RH×W×C, instead of predicting separate kernels K(s)
+0351: for each scale s, we define a single shared base kernel and
+0352: reuse it across multiple scales via dilation:
+0353: K∈RH×W×3×3(14)
+0354: K(s)
+0355: p(∆) =K p(δ),∆ =s·δ, δ∈ {−1,0,1}2(15)
+0356: where positions not covered by this mapping are set to zero.
+0357: The output at scalesfor pixelpis:
+0358: ˆJ(s)(p) =X
+0359: δ∈{−1,0,1}2Kp(δ)·I(p+sδ)(16)
+0360: 4
+0361: 
+0362: --- Page 5 ---
+0363: From Physical Degradation Models to Task-Aware All-in-One Image Restoration
+0364: Table 1.Quantitative results in the all-in-one setting with task-specific, task-aligned, and all-in-one IR methods.
+0365: Type MethodsDeraining Desnowing Dehazing Average
+0366: PSNR↑SSIM↑PSNR↑SSIM↑PSNR↑SSIM↑ PSNR↑SSIM↑
+0367: SpecificMSP-Former (Chen et al., 2023) 29.25 0.906 32.81 0.955 32.89 0.970 31.65 0.944
+0368: EfDeRain+ (Guo et al., 2025b) 31.18 0.912 29.96 0.938 33.25 0.971 31.46 0.940
+0369: PGH2Net (Su et al., 2025) 29.89 0.907 32.18 0.943 35.55 0.983 32.21 0.944
+0370: ALGNet (Gao et al., 2024a) 29.32 0.905 31.56 0.944 33.11 0.977 31.33 0.942
+0371: AlignedFSNet (Cui et al., 2023a) 30.85 0.909 32.88 0.947 34.82 0.981 32.85 0.946
+0372: MHNet (Gao et al., 2025) 30.69 0.906 32.03 0.943 34.59 0.980 32.44 0.943
+0373: PPTformer (Wang et al., 2025) 30.88 0.910 32.80 0.945 34.66 0.980 32.78 0.945
+0374: ACL (Gu et al., 2025) 31.11 0.912 32.91 0.948 34.81 0.981 32.94 0.947
+0375: All-in-OneAdaIR (Cui et al., 2025) 31.22 0.911 32.99 0.949 35.31 0.982 33.17 0.947
+0376: VLU-Net (Zeng et al., 2025) 31.07 0.910 33.02 0.952 35.43 0.984 33.17 0.949
+0377: Perceive-IR (Zhang et al., 2025) 31.13 0.911 33.11 0.952 35.35 0.983 33.20 0.949
+0378: Defusion (Luo et al., 2025) 30.98 0.910 33.29 0.953 35.52 0.985 33.26 0.949
+0379: OPIR(Ours) 31.96 0.914 34.14 0.959 35.96 0.984 34.02 0.952
+0380: To further reduce computation, we note that kernel weights
+0381: are shared across scales. Let ∆s={s·δ|δ∈ {−1,0,1}2}
+0382: denote sampled offsets, and Isampled ∈RH×W×9×Sthe
+0383: tensor of sampled image values for Sscales. Then the
+0384: multi-scale convolution can be written as:
+0385: ˆJ(s)
+0386: p=9X
+0387: i=1Kp(δi)·I sampled (p, i, s)(17)
+0388: reducing per-pixel complexity from O(HW(2s+ 1)2)to
+0389: O(9HW) , independent of S, and avoiding explicit materi-
+0390: alization of K(s). Finally, we adopt a learnable fusion α(s)
+0391: p
+0392: across scales:
+0393: ˆIp=SX
+0394: s=1α(s)
+0395: p·ˆI(s)
+0396: p,SX
+0397: s=1α(s)
+0398: p= 1, α(s)
+0399: p≥0(18)
+0400: This approach enables adaptive selection of the effective re-
+0401: ceptive field per pixel while maintaining low computational
+0402: footprint. Compared to (Guo et al., 2025b), our method
+0403: generates all scale offsets in a single loop, performs multi-
+0404: scale convolution in parallel, and compresses redundant
+0405: computation with learnable fusion weights.
+0406: 3.3. Task-Aware Module
+0407: Different image restoration tasks correspond to distinct
+0408: degradation processes, requiring task-specific adaptation
+0409: of the predicted inverse operator. To achieve this efficiently,
+0410: we introduce a task-aware module (TAM) that modulates
+0411: a shared base kernel Kusing lightweight, task-specific pa-
+0412: rameters θt. The TAM also facilitates spatially-varying
+0413: modulation to emphasize different regions depending on the
+0414: task. Let pindex a pixel and N(p) its local neighborhood.
+0415: Then the modulated kernel for pixelpis:
+0416: ˜Kp(q) =K p(q)·m p(q;θ t), q∈ N(p),(19)where mp(q;θ t)is the task-aware modulation weight pre-
+0417: dicted by TAM. The restored pixel is then obtained via local
+0418: convolution:
+0419: ˆJp=X
+0420: q∈N(p)˜Kp(q)·I(q).(20)
+0421: To jointly handle multiple tasks, we introduce a vector of
+0422: task embeddings et∈Rd, and define the TAM output as a
+0423: function of both the local kernel and the task embedding:
+0424: mp(q;θ t) =g TAM(Kp(q),e t),(21)
+0425: where gTAM(·)is implemented as a lightweight MLP. This
+0426: design allows the operator to adapt dynamically to the degra-
+0427: dation type while maintaining a shared backbone, reducing
+0428: memory and computation overhead compared to learning
+0429: independent kernels for each task.

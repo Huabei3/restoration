@@ -1,0 +1,11 @@
+# args
+config: configs/opir_all_in_one_overfit.yaml
+device: cuda
+resume: None
+amp: False
+overfit_check: True
+num_pairs: 4
+/determined/alluxio/public/Image_Restoration/public_datasets/derain/Rain1400/training/rainy_image/740_7.jpg /determined/alluxio/public/Image_Restoration/public_datasets/derain/Rain1400/training/ground_truth/740.jpg 0
+/determined/alluxio/public/Image_Restoration/public_datasets/derain/Rain1400/training/rainy_image/474_14.jpg /determined/alluxio/public/Image_Restoration/public_datasets/derain/Rain1400/training/ground_truth/474.jpg 0
+/determined/alluxio/public/Image_Restoration/public_datasets/dehaze/RESIDE/OTS_BETA/haze/3208_0.9_0.2.jpg /determined/alluxio/public/Image_Restoration/public_datasets/dehaze/RESIDE/OTS_BETA/clear/3208.jpg 2
+/determined/alluxio/public/Image_Restoration/public_datasets/dehaze/RESIDE/OTS_BETA/haze/3840_0.85_0.16.jpg /determined/alluxio/public/Image_Restoration/public_datasets/dehaze/RESIDE/OTS_BETA/clear/3840.jpg 2
